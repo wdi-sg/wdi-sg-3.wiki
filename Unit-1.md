@@ -1,11 +1,3 @@
-## Unit 1
-
-Unit 1 is all about showing the humble beginnings of the web and introducing you to foundational programming concepts that we'll use for the entire rest of the course.
-
-Since our pre-work a large portion of our curriculum practices programming concepts in JavaScript, in this unit, we review data types, functions, and other foundational concepts in JavaScript.
-
-Another goal of this unit is also to feel the need for HTML templates and saving data, so that you appreciate the necessity of the topics in the units to follow.
-
 #### Week 1
 We'll focus on the basics, HTML, CSS and navigating the browsers and the file system.
 We introduce the idea of a mini project, something which you'll develop across the course of the week.
