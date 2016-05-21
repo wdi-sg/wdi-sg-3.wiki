@@ -9,6 +9,9 @@ Here, you'll find notes for the lessons we covered in class.
 **Jonathan Phoon** | Instructional Assistant | jonathan.phoon@generalassemb.ly  
 **Gabrielle Ong** | Instructional Assistant | gabrielle.ong@generalassemb.ly
 
+##Personal Dashboard
+Some clever stuff here:)
+
 ##Classroom Culture
 1. lala
 2. lala
