@@ -1,5 +1,3 @@
-##Classroom Culture
-
 1. **We maintain a conducive learning environment!**
     - We keep the classroom clean and fresh!
     - No toilet hogging (ie no playing games in there)
