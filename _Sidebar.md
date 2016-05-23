@@ -1,3 +1,3 @@
 - [Home] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Home)
 - [Unit 1] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Unit-1)
-    - [Day 1] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Home)
+    - [Day 1] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-1)
