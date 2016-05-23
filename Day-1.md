@@ -48,6 +48,7 @@ There's been a murder. Track down the murderer using just your command line. Dow
 - Write basic JavaScript
 
 #4. [Chrome - Independent Practice] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-1-chromeDevTools-independentPractice)
+Edit a Google page to make it General Assembly's
 
 #5. Essential Dev tools: Editor
 ### Objectives
