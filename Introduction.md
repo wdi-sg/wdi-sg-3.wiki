@@ -14,12 +14,12 @@ Some clever stuff here:)
 
 ##Classroom Culture
 
-1. We maintain a conducive learning environment!
+1. **We maintain a conducive learning environment!**
     - We keep the classroom clean and fresh!
     - No toilet hogging (ie no playing games in there)
     - Food is fine as long as it doesn't irritate others
 
-2. We are committed to learning!
+2. **We are committed to learning!**
     - We stay focused during lessons
     - We avoid using phones, laptops and other distracting things when someone is speaking.
     - We listen when someone speaks
@@ -27,7 +27,7 @@ Some clever stuff here:)
     - We set our own targets and commit to them
     - We have 15 mins a day for after-class Q&As
 
-3. We help one another!
+3. **We help one another!**
     - If we want to go fast, we go alone. If we want to go far, we go together.
     - We are generous in sharing our strengths and knowledge
     - We are open to criticism. We should not be afraid of it because it helps us learn.
@@ -35,7 +35,7 @@ Some clever stuff here:)
     - We look out for make sure no one gets left behind
     - We give appreciation and feedback to one another on our sharing wall (virtual or online)
 
-4. We have fun!
+4. **We have fun!**
     - We socialise with one another and do not have cliques
     - We swop seats twice a week
     - We share food and drink places in the area
@@ -43,8 +43,8 @@ Some clever stuff here:)
     - We hang out outside class
 
 ##Class Structure (class starts promptly at 9am)
-    - Warm up
-    - Lesson
-    - Lunch
-    - Mini lesson
-    - Homework
+- Warm up
+- Lesson
+- Lunch
+- Mini lesson
+- Homework
