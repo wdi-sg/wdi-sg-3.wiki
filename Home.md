@@ -10,7 +10,12 @@ Here, you'll find notes for the lessons we covered in class.
 **Gabrielle Ong** | Instructional Assistant | gabrielle.ong@generalassemb.ly
 
 ##Personal Dashboard
-Some clever stuff here:)
+Is it 5.45pm? please head to gasd.herokuapp.com to update your Dashboard! (gasd stands for GA Student Dashboard). It is for you to:
+- self evaluate how confident you are of **practising the topic on your own, outside of class**
+- record what specific areas you're unsure of
+- suggest on how we can improve our instruction. 
+
+Built painstakingly by Jonathan, please try to update it daily!
 
 ##Classroom Culture
 
@@ -42,7 +47,7 @@ Some clever stuff here:)
     - We celebrate each other's birthdays
     - We hang out outside class
 
-##Class Structure (class starts promptly at 9am)
+##Class Structure (class starts promptly at 10am)
 - Warm up
 - Lesson
 - Lunch
