@@ -1,3 +1,6 @@
-- [Home] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Home)
+- [Introduction] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Introduction)
+    - [Attendance] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Attendance)
+    - [Classroom Culture] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Classroom-culture)
 - [Unit 1] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Unit-1)
     - [Day 1] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-1)
+    - [Day 2] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-2)
