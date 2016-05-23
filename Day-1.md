@@ -47,7 +47,9 @@ There's been a murder. Track down the murderer using just your command line. Dow
 - Write basic HTML
 - Write basic JavaScript
 
-#4. Essential Dev tools: Editor
+#4. [Chrome - Independent Practice] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-1-chromeDevTools-independentPractice)
+
+#5. Essential Dev tools: Editor
 ### Objectives
 *After this lesson, students will be able to:*
 
