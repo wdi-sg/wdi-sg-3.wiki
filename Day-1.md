@@ -1,8 +1,8 @@
 #What we covered today:
-- Terminal Basics
-- Terminal Lab
-- Essential Dev Tools: Chrome
-- Essential Dev Tools: Editor
+1. Terminal Basics
+2. Terminal Lab
+3. Essential Dev Tools: Chrome
+4. Essential Dev Tools: Editor
 
 #Homework: 
 1.[Terminal City Murder](https://github.com/veltman/clmystery)
@@ -11,7 +11,7 @@ There's been a murder. Track down the murderer using just your command line. Dow
 
 ***
 
-#Terminal Basics:
+#1. Terminal Basics:
 ### Objectives
 *After this lesson, students will be able to:*
 
@@ -28,9 +28,9 @@ There's been a murder. Track down the murderer using just your command line. Dow
 - Be comfortable navigating between folders on the command line
 - Take a look at some simple keyboard shortcuts to practice: [CLI Shortcuts](https://gist.github.com/alexpchin/01caa027b825d5f98871)
 
-#[Terminal Lab] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-1-terminal-lab)
+#2. [Terminal Lab] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-1-terminal-lab)
 
-#Essential Dev Tools: Chrome
+#3. Essential Dev Tools: Chrome
 ### Objectives
 *After this lesson, students will be able to:*
 
@@ -44,7 +44,7 @@ There's been a murder. Track down the murderer using just your command line. Dow
 - Write basic HTML
 - Write basic JavaScript
 
-#Essential Dev tools: Editor
+#4. Essential Dev tools: Editor
 ### Objectives
 *After this lesson, students will be able to:*
 
