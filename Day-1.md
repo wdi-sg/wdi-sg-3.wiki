@@ -7,6 +7,7 @@
 #Homework: 
 1.[Terminal City Murder](https://github.com/veltman/clmystery)  
 There's been a murder. Track down the murderer using just your command line. Download the Zip file from github to begin. Don't use the hints unless you absolutely have too!  
+
 2. Pick an editor
 
 ***
