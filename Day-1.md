@@ -27,7 +27,9 @@ There's been a murder. Track down the murderer using just your command line. Dow
 - Open the terminal
 - Issue one or more commands on the command line
 - Be comfortable navigating between folders on the command line
-- Take a look at some simple keyboard shortcuts to practice: [CLI Shortcuts](https://gist.github.com/alexpchin/01caa027b825d5f98871)
+
+### Resources:
+- [Terminal Mac Cheatsheet] (https://github.com/0nn0/terminal-mac-cheatsheet) 
 
 #2. [Terminal Lab] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-1-terminal-lab)
 
