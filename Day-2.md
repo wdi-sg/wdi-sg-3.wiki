@@ -7,6 +7,7 @@
 
 #Homework: 
 1. Mini Project: HTML, Selectors & Multiple Pages
+2. [CSS Dinner Game] (http://flukeout.github.io/)
 
 ***
 #1. Agile Development, Wireframes, and User Stories
