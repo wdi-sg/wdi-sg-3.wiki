@@ -4,3 +4,4 @@
 - [Unit 1] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Unit-1)
     - [Day 1] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-1)
     - [Day 2] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-2)
+    - [Day 3] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-3)
