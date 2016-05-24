@@ -6,7 +6,7 @@
 5. CSS Pseudo selectors & Transitions
 
 #Homework: 
-1. Mini Project: HTML, Selectors & Multiple Pages
+1. Mini Project: Create a Biography page for someone who inspires you. Use what you've learnt today about HTML & CSS. Remember to [reset your CSS](http://meyerweb.com/eric/tools/css/reset/)
 2. [CSS Dinner Game] (http://flukeout.github.io/)
 
 ***
@@ -65,7 +65,6 @@ For example:
 - Apply a set of styles to children of a specific class or tag
 - Change the style of a specific element using an inline style
 
-
 ### Preparation
 
 *Before this lesson, students should already be able to:*
@@ -75,10 +74,13 @@ For example:
 - Open the chrome console and inspect elements.
 
 ### Useful Resources
-![HTML Element Flowchart] (http://html5doctor.com/downloads/h5d-sectioning-flowchart.png)
+1. [MDN- HTML Elements] (https://developer.mozilla.org/en/docs/Web/HTML/Element)
+2. [The 30 CSS Selectors you must memorise] (http://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048)
+3. ![HTML Element Flowchart] (http://html5doctor.com/downloads/h5d-sectioning-flowchart.png)
 
 #3. [CSS Classes & IDs - Independent Practice](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-2-classIDs-independentPractice)
 
 #4. [Build a Website Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-2-buildAWebsite-lab)
 
 #5. CSS Pseudo selectors & Transitions
+[Jeremiah's Codepen - Hello World example] (http://codepen.io/ga-sg/pen/eZqQQd)
