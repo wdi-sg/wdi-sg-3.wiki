@@ -13,6 +13,6 @@ Here, you'll find notes for the lessons we covered in class.
 Is it 5.45pm? please head to gasd.herokuapp.com to update your Dashboard! (gasd stands for GA Student Dashboard). It is for you to:
 - self evaluate how confident you are of practising the topic on your own, outside of class
 - record what specific areas you're unsure of
-- suggest on how we can improve our instruction. 
+- suggest how we can improve our instruction. 
 
 Built painstakingly by Jonathan, please try to update it daily!
