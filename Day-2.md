@@ -1,6 +1,6 @@
 #What we covered today:
 1. Agile Development, Wireframes, and User Stories
-2. CSS Selectors
+2. HTML, CSS Selectors
 3. CSS Classes & IDs - Independent Practice (Part 1 & 2)
 4. Build a Website Lab
 5. CSS Pseudo selectors & Transitions
@@ -53,7 +53,7 @@ For example:
 
 
 
-#2. CSS Selectors
+#2. HTML, CSS Selectors
 ### Objectives
 *After this lesson, students will be able to:*
 
@@ -73,6 +73,8 @@ For example:
 - Use a text editor
 - Open the chrome console and inspect elements.
 
+### Useful Resources
+![HTML Element Flowchart] (http://html5doctor.com/downloads/h5d-sectioning-flowchart.png)
 
 #3. [CSS Classes & IDs - Independent Practice](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-2-classIDs-independentPractice)
 
