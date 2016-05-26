@@ -22,10 +22,14 @@
 
 ### [Code Along] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-4-responsiveDesign-codeAlong)
 
-### Resources
+### Responsive Design tools
 - [Can I use] (http://caniuse.com/)
-- [CSS Tricks - Flexbox] (https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [Ghostlab](http://vanamco.com/ghostlab/), for example is a service that will test how your site runs on many different browsers, inspects and points out CSS problems, and also provides compilation services for preprocessors like Sass.
+- Chrome's new developer tools
 
-# 2. Reading Docs
+### Resources
+- [CSS Tricks - Flexbox] (https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [Media Queries MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)
+- [CSS-Tricks - Media Queries](https://css-tricks.com/snippets/css/media-queries-for-standard-devices/)
 
 # 3. [Responsive Design Lab]
