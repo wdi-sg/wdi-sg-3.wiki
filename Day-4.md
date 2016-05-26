@@ -1,7 +1,6 @@
 #What we covered today:
 1. Responsive Design & Flexbox
-2. Reading Docs
-3. Responsive Design Lab
+2. Responsive Design Lab
 
 #Homework: 
 1. [Flexbox Froggy] (http://flexboxfroggy.com/) - great game to learn flexbox!
@@ -32,4 +31,4 @@
 - [Media Queries MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)
 - [CSS-Tricks - Media Queries](https://css-tricks.com/snippets/css/media-queries-for-standard-devices/)
 
-# 3. [Responsive Design Lab]
+# 2. [Responsive Design Lab]
