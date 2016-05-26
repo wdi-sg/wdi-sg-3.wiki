@@ -1,14 +1,13 @@
 #What we covered today:
-1. Responsive Design
-2. Flexbox
-3. Reading Docs
-4. Responsive Design Lab
-
+1. Responsive Design & Flexbox
+2. Reading Docs
+3. Responsive Design Lab
 
 #Homework: 
 1. [Flexbox Froggy] (http://flexboxfroggy.com/) - great game to learn flexbox!
 
 ***
+
 # 1. Responsive Design
 
 ### Objectives
@@ -19,11 +18,14 @@
 
 ### Preparation
 *Before this lesson, students should already be able to:*
-
 - Write basic HTML/CSS
 
-# 2. Flexbox
+### [Code Along] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-4-responsiveDesign-codeAlong)
 
-# 3. Reading Docs
+### Resources
+- [Can I use] (http://caniuse.com/)
+- [CSS Tricks - Flexbox] (https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
-# 4. [Responsive Design Lab] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-4-responsiveDesign-lab)
+# 2. Reading Docs
+
+# 3. [Responsive Design Lab]
