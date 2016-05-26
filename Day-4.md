@@ -18,8 +18,6 @@
 *Before this lesson, students should already be able to:*
 - Write basic HTML/CSS
 
-### [Code Along] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-4-responsiveDesign-codeAlong)
-
 ### Responsive Design tools
 - [Can I use] (http://caniuse.com/)
 - [Ghostlab](http://vanamco.com/ghostlab/), for example is a service that will test how your site runs on many different browsers, inspects and points out CSS problems, and also provides compilation services for preprocessors like Sass.
