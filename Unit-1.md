@@ -19,8 +19,8 @@ Now we dive into JavaScript but continue to focus on CSS during our warmups to k
 |             | Mon                             | Tues               | Weds                | Thurs                        | Fri                |
 |-------------|---------------------------------|--------------------|---------------------|------------------------------|--------------------|
 | **Warmup**      | CSS Animation                   | CSS Learn a layout | CSS Learn a layout  | CSS Learn a layout           | Mini Project Demos |
-| **Lesson**      | Data Types & Control Flow       | Functions          | CSS Box Model       | DOM & Jquery                 | Trello             |
+| **Lesson**      | Data Types & Control Flow       | Functions          | Objects + Constructors       | DOM & Jquery                 | Trello             |
 | **Lunch**       |                                 |                    |                     |                              |                    |
-| **Lab**         | Food Ordering lab               | Functions Lab      | Website replication | Tic Tac Toe                  | **Project 1**         |
+| **Lab**         | Food Ordering lab               | Functions Lab      | Objectify Lab | Tic Tac Toe                  | **Project 1**         |
 | **Mini Lesson** | Editor Plugins: Linters & Emmet | Callbacks          | Javascript Q&A      | UXDI talk                    |                    |
 | **Homework**    | Variables                       | Timer Lab          | Mini Project 2      | Add jQuery to Mini Project 2 |                    |
