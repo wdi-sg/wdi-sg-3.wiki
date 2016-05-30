@@ -7,7 +7,7 @@
 4. Domain Names
 
 #Homework: 
-# 1. Mini Project 1 - Who Inspires You
+## 1. Mini Project 1 - Who Inspires You
 ​
 Create a biography page for someone you find inspiring and host it on Github Pages.
 ​
@@ -75,5 +75,3 @@ Use the internet and what you've learned today to answer the following questions
 
 
 # 2. [Git Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-5-git-lab)
-
-##### We are wondering whether anyone reads these wikis haha slack Gabrielle if you see this:) + any suggestions!
