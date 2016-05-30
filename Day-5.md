@@ -1,5 +1,3 @@
-### Congrats you survived week 1!! 
-
 #What we covered today:
 1. Git & Github, Branching & Deployment
 2. Git Lab
