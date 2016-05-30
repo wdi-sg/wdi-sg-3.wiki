@@ -22,5 +22,5 @@ Now we dive into JavaScript but continue to focus on CSS during our warmups to k
 | **Lesson**      | Data Types & Control Flow       | Functions          | Objects + Constructors       | DOM & Jquery                 |             |
 | **Lunch**       |                                 |                    |                     |                              |                    |
 | **Lab**         | Food Ordering lab               | Functions Lab      | Objectify Lab | Tic Tac Toe                  | **Project 1**         |
-| **Mini Lesson** | Git Branching & Forking | Callbacks          | Javascript Q&A      | UXDI talk                    |  Editor Plugins: Linters & Emmet   |
+| **Mini Lesson** | Git Branching & Forking | Callbacks          | Editor Plugins: Linters & Emmet     | UXDI talk                    |     |
 | **Homework**    | Variables                       | Timer Lab          | Mini Project 2      | Add jQuery to Mini Project 2 |                    |
