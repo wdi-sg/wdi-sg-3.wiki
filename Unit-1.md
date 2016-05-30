@@ -19,7 +19,7 @@ Now we dive into JavaScript but continue to focus on CSS during our warmups to k
 |             | Mon                             | Tues               | Weds                | Thurs                        | Fri                |
 |-------------|---------------------------------|--------------------|---------------------|------------------------------|--------------------|
 | **Warmup**      | CSS Mini Project Presentations                   | CSS Learn a layout | CSS Learn a layout  | CSS Learn a layout           | Mini Project Demos |
-| **Lesson**      | Data Types & Control Flow       | Functions          | Objects + Constructors       | DOM & Jquery                 | Trello             |
+| **Lesson**      | Data Types & Control Flow       | Functions          | Objects + Constructors       | DOM & Jquery                 |             |
 | **Lunch**       |                                 |                    |                     |                              |                    |
 | **Lab**         | Food Ordering lab               | Functions Lab      | Objectify Lab | Tic Tac Toe                  | **Project 1**         |
 | **Mini Lesson** | Editor Plugins: Linters & Emmet | Callbacks          | Javascript Q&A      | UXDI talk                    |                    |
