@@ -6,7 +6,7 @@
 5. Git Branches
 
 #Homework:
-1. Javascript Mini Project - Tic Tac Toe
+1. [Javascript Mini Project - Tic Tac Toe] (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-6-homework)
 
 We're going to build Tic Tac Toe BUT we're not going to have a UI, in fact we're going to do it using some TDD principles.
 
