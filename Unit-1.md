@@ -18,9 +18,9 @@ Now we dive into JavaScript but continue to focus on CSS during our warmups to k
 
 |             | Mon                             | Tues               | Weds                | Thurs                        | Fri                |
 |-------------|---------------------------------|--------------------|---------------------|------------------------------|--------------------|
-| **Warmup**      | CSS Mini Project Presentations                   | CSS Learn a layout | CSS Learn a layout  | CSS Learn a layout           | Mini Project Demos |
-| **Lesson**      | Data Types & Control Flow       | Functions          | Objects + Constructors       | DOM & Jquery                 |             |
-| **Lunch**       |                                 |                    |                     |                              |                    |
-| **Lab**         | Food Ordering lab               | Functions Lab      | Objectify Lab | Tic Tac Toe                  | **Project 1**         |
-| **Mini Lesson** | Git Branching & Forking | Callbacks          | Editor Plugins: Linters & Emmet     | UXDI talk                    |     |
-| **Homework**    | Variables                       | Timer Lab          | Mini Project 2      | Add jQuery to Mini Project 2 |                    |
+| **Warmup**      | CSS Mini Project Presentations  | Linters            | CSS Learn a layout      | CSS Learn a layout           | Mini Project Demos |
+| **Lesson**      | Data Types & Control Flow       | Functions          | Callbacks               | DOM & Jquery                 |                    |
+| **Lunch**       |                                 |                    |                         |                              |                    |
+| **Lab**         | Food Ordering lab               | Functions Lab      | Callbacks Lab (timer)   | +JQuery Lab                  | **Project 1**      |
+| **Mini Lesson** | Git Branching & Forking         | Objects            | JS Q&A                  | UXDI talk                    |                    |
+| **Homework**    | Tic Tac Toe (No UI)             | Refactor TTT       | Add Timelimits to TTT   | Add interface to TTT         |                    |
