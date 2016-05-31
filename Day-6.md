@@ -1,5 +1,4 @@
 #What we covered today:
-0. CSS Mini Project Presentations
 1. Internet Fundamentals
 2. JS: Data Types
 3. Control flow
