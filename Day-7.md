@@ -6,7 +6,10 @@
 5. Objects Independent Practice
 
 #Homework:
-1.
+1. Refactor yesterday's Tic Tac Toe code   
+    - Write the functions as given [here](https://github.com/jeremiahalex/tic-tac-tester) and include the test file `tic-tac-tester.js` in your project directory.
+    - How to approach this: write functions to pass the tests starting with the first few.
+    - If you're stuck, you can refer to Jon's solution in `testing-the-tester.js`. But try it out on your own, you learn from the process.
 
 ***
 
