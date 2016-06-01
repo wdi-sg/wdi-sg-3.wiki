@@ -1,9 +1,7 @@
 #What we covered today:
 0.
-1.
-2.
-3.
-4.
+0.
+0.
 
 #Homework:
 1.
