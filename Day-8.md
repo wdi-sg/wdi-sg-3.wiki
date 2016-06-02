@@ -1,38 +1,16 @@
 #What we covered today:
-0. Constructors & Prototypes
-0. Constructors & Prototypes Independent Practice
 0. Callbacks
 0. Callbacks Independent Practice
 0. Callbacks Lab (Timer)
 
 #Homework:
-1.
+0. Finish Callbacks Lab (Timer)
+0. More tests have been added to the Tic Tac Toe, git pull from  the [repo](https://github.com/jeremiahalex/tic-tac-tester) to update your code and solve the tests
+0. Bonus: Add a time limit to your Tic Tac Toe
 
 ***
 
-# 1. Constructors and Prototypes
-### Objectives
-*After this lesson, students will be able to:*
-
-- Compare JS prototypes with Ruby classes
-- Identify the properties that are inherited by an object's prototype
-- Use the `new ` operator with one or more arguments to set initial properties on a newly-constructed object
-
-### Preparation
-- Specify a new object's prototype using the `Object.create` method
-- Describe the prototype inheritance chain
-
-*Before this lesson, students should already be able to:*
-
-- Write JavaScript functions
-- Describe the difference between functions and methods in JavaScript
-- Describe how functions work with variables in JavaScript
-
-
-# 2. [Constructors & Prototypes Independent Practice](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-8-constructors-independentPractice)
-
-
-# 3. Callbacks
+# 1. Callbacks
 ### Objectives
 *After this lesson, students will be able to:*
 
@@ -48,6 +26,6 @@
 - Explain what an anonymous function is in javascript
 
 
-# 4. [Callbacks Independent Practice](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-8-callbacks-independentPractice)
+# 2. [Callbacks Independent Practice](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-8-callbacks-independentPractice)
 
-# 5. [Callbacks Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-8-callbacks-lab)
+# 3. [Callbacks Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-8-callbacks-lab)
