@@ -3,16 +3,19 @@
 Welcome to the wiki!
 Here, you'll find notes for the lessons we covered in class.
 
-##Instructional Team
+## [Our Calendar](https://calendar.google.com/calendar/embed?src=generalassemb.ly_hur7v9j9m8e2a463ls76b5ipfs%40group.calendar.google.com&ctz=Asia/Singapore)
+Refer to it for the detailed topics we cover each day
+
+## Instructional Team
 
 **Jeremiah Alexander** | Lead Instructor | jeremiah.alexander@ga.co      
 **Jonathan Phoon** | Instructional Assistant | jonathan.phoon@generalassemb.ly  
 **Gabrielle Ong** | Instructional Assistant | gabrielle.ong@generalassemb.ly
 
-##Personal Dashboard
+## Personal Dashboard
 Is it 5.45pm? please head to gasd.herokuapp.com to update your Dashboard! (gasd stands for GA Student Dashboard). It is for you to:
 - self evaluate how confident you are of practising the topic on your own, outside of class
 - record what specific areas you're unsure of
-- suggest how we can improve our instruction. 
+- suggest how we can improve our instruction.
 
-Built painstakingly by Jonathan, please try to update it daily!
+Built painstakingly by Jonathan, please update it daily!
