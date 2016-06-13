@@ -50,4 +50,4 @@
 - Explain JS objects, conceptually
 - Write simple Ruby methods
 
-# 5. Ruby Objects & Methods Lab(https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-11-rubyObjectsMethods-lab)
+# 5. [Ruby Objects & Methods Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-11-rubyObjectsMethods-lab)
