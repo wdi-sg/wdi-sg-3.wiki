@@ -1,4 +1,4 @@
-  # Unit 1 Assignments & Projects:
+# Unit 1 Assignments & Projects:
 0. Biography Website (Mini Project 1)
 0. Tic-Tac-Toe (Mini Project 2)
 0. Project 1(a): Quiz Game. Link to Quiz Tester [here](https://github.com/jeremiahalex/quiz-tester) Project 1(a) is compulsory and there as a safety blanket.
