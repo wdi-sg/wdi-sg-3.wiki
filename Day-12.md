@@ -2,6 +2,7 @@
 0. Intro to testing with Rspec
 0. TDD Ping Pong
 0. How the internet works
+0. Intro to Rails
 
 #Homework:
 1. Exercism Hamming Challenge
@@ -41,5 +42,25 @@
 
 ### Preparation
 *Before this lesson, students should already be able to:*
-
 - Use a web browser
+
+# 4. Intro to rails
+
+### Objectives
+*After this lesson, students will be able to:*
+
+- Create a new Rails application with PostgreSQL
+- Describe similarities between Sinatra routing & Rails routing
+- Generate a controller
+- Create methods for a RESTful controller
+- Create views
+- Generate a model
+
+### Preparation
+*Before this lesson, students should already be able to:*
+
+- Execute ruby code in `irb`
+- Explain the difference between HTTP request/request
+- Explain MVC
+- Describe SQL
+- Write SQL select statements
