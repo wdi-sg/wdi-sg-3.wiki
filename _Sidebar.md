@@ -13,5 +13,6 @@
     - [Day 9] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-9)
 - [Unit 2 Assignments] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Unit-1-Assignments)
     - [Day 11] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-11)
+    - [Day 12] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-12)
 
 Note: Links wont work till the day itself

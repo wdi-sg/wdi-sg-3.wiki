@@ -16,25 +16,7 @@ We're going to build Tic Tac Toe BUT we're not going to have a UI, in fact we're
     4. Use logic to calculate the winner of a game.
 
 ***
-
-# 1. Internet Fundamentals
-### Objectives
-*After this lesson, students will be able to:*
-
-- Explain the differences between a client and server
-- Explain the difference between the Internet and the World Wide Web
-- Explain the significance of an Internet Protocol (IP) address
-- Explain how data travels through the internet
-- Breakdown the components of a URL: protocol, subdomain, domain, extension, resources
-- Identify and describe the most common HTTP request/response headers and the information associated with each
-
-### Preparation
-*Before this lesson, students should already be able to:*
-
-- Use a web browser
-
-
-# 2. Javascript: Data Types, Arrays
+# 1. Javascript: Data Types, Arrays
 ### Objectives
 *After this lesson, students will be able to:*
 
@@ -52,7 +34,7 @@ We're going to build Tic Tac Toe BUT we're not going to have a UI, in fact we're
 - Be comfortable with a text editor
 
 
-# 3. Control flow
+# 2. Control flow
 ### Objectives
 *After this lesson, students will be able to:*
 
@@ -68,9 +50,9 @@ We're going to build Tic Tac Toe BUT we're not going to have a UI, in fact we're
 - Create Variables in javascript
 - Use a text editor
 
-# 4. [JS Variables Loops Conditionals Lab (Food ordering)](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-6-variablesLoopsConditionals-lab)
+# 3. [JS Variables Loops Conditionals Lab (Food ordering)](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-6-variablesLoopsConditionals-lab)
 
-# 5. Git Branches
+# 4. Git Branches
 ### Objectives
 - Create, merge and delete branches on local and remote repositories
 - Describe how branching and merging allows for collaboration during development
