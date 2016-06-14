@@ -1,15 +1,16 @@
 #What we covered today:
 0. Intro to testing with Rspec
 0. TDD Ping Pong
-0. How the internet works
-0. Intro to Rails
+0. Ruby Recap (must knows)
 
 #Homework:
-1. Exercism Hamming Challenge
+0. Exercism Hamming Challenge
+0. Install ruby on rails v5
+0. Tic Tac Toe Tests in ruby
 
 ***
 
-# 1. Intro to Testing
+# 1. Intro to Testing with Rspec
 
 ### Objectives
 *After this lesson, students will be able to:*
@@ -27,40 +28,62 @@
 
 
 # 2. TDD Ping Pong
-  More info later
+  Pair up, write tests and pass them!
+  Create classes, instances, attributes and methods.
 
-# 3. Internet Fundamentals
-### Objectives
-*After this lesson, students will be able to:*
+# 3. Ruby Recap (Must Knows)
 
-- Explain the differences between a client and server
-- Explain the difference between the Internet and the World Wide Web
-- Explain the significance of an Internet Protocol (IP) address
-- Explain how data travels through the internet
-- Breakdown the components of a URL: protocol, subdomain, domain, extension, resources
-- Identify and describe the most common HTTP request/response headers and the information associated with each
+#### 1. Function vs Method
+- Method belongs to Objects (rmb, class is an object)
 
-### Preparation
-*Before this lesson, students should already be able to:*
-- Use a web browser
+```
+class Human
+  # walk is a function and a method
+  def walk
+    #do something
+  end
+end
 
-# 4. Intro to rails
+# eat is a function but not a method
+def eat
+  # do something
+end
+```
+#### 2. Attribute vs Method
+- Method does something, Attribute doesnt
+- For example: class Human has attributes eg. height, weight. Human has methods eg. eat(), sleep(), grow().
+- Methods sometimes change attributes - grow() changes height/ weight.
+- NOTE Confusing bit here: Attributes are created with getter and setter methods (see below, Getter & Setters)
 
-### Objectives
-*After this lesson, students will be able to:*
+#### 3. Getter & Setters
+```
+# Getter:
+def name
+  @name
+end
 
-- Create a new Rails application with PostgreSQL
-- Describe similarities between Sinatra routing & Rails routing
-- Generate a controller
-- Create methods for a RESTful controller
-- Create views
-- Generate a model
+# Setter:
+def name= name
+  @name = name
+end
 
-### Preparation
-*Before this lesson, students should already be able to:*
+# Getter & Setter methods can be put into one line:
+attr_accessor :name
 
-- Execute ruby code in `irb`
-- Explain the difference between HTTP request/request
-- Explain MVC
-- Describe SQL
-- Write SQL select statements
+```
+#### 4. Class vs Instance
+- Eg. Class is Honda, Instances are SJK1234A, SFJ4321B.
+- Eg Class is Human, Instances are Jeremiah, Jon, Gab.
+- TLDR: Class is the "blueprint" that instances are created from.
+
+#### 5. Class vs Instance Method
+  - Class attributes
+    - `@@attribute`
+  - Class methods:
+    - `.method`
+    - do not require an instance to operate on
+  - Instance attributes
+    - `@attribute`
+  - Instance methods
+    - `#method`
+    - require an instance to operate on
