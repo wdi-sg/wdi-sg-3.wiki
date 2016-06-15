@@ -55,4 +55,4 @@
 
 - Execute ruby code in `irb`
 
-# 3. [Layouts, Views & Partials Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-13-layoutsViewsPartials-lab)
+# 3. [Layouts, Views & Partials Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-13-railsLayoutsViews-lab)
