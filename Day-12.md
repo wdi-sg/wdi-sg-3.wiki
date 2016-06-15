@@ -87,3 +87,34 @@ attr_accessor :name
   - Instance methods
     - `#method`
     - require an instance to operate on
+
+    ```
+    class Apple
+    	attr_accessor :color
+
+    	@@count = 0
+
+    	def initialize(col)
+    		@color = col
+    		@@count += 1
+    	end
+
+    	def count
+    		@@count
+    	end
+
+    	#to make count a class method
+    	# def self.count
+    	# 	@@count
+    	# end
+    end
+
+    red_apple = Apple.new('red')
+    puts red_apple.color # => red
+
+    green_apple = Apple.new('green')
+    puts green_apple.color # => green
+    puts green_apple.count # => 2
+
+    # puts Apple.count => gives error because count is an instance method
+    ```
