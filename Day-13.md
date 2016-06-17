@@ -1,6 +1,7 @@
 #What we covered today:
 0. Internet Fundamentals
 0. Intro to Rails
+0. Layouts, Views & Partials
 0. Layouts, Views & Partials Lab
 
 
@@ -55,4 +56,20 @@
 
 - Execute ruby code in `irb`
 
-# 3. [Layouts, Views & Partials Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-13-railsLayoutsViews-lab)
+# 3. Layouts, Views & Partials
+
+### Objectives
+*After this lesson, students will be able to:*
+
+- Describe how templates & views work together
+- Use partials for static content and rendering dynamic content
+
+### Preparation
+*Before this lesson, students should already be able to:*
+
+- Write HTML
+- Describe how to yield a template in a layout
+- Use Ruby instance variables in templates
+- Use params to store data in instance variables
+
+# 4. [Layouts, Views & Partials Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-13-railsLayoutsViews-lab)
