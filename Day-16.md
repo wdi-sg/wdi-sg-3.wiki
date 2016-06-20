@@ -21,6 +21,14 @@
 
 - Describe how objects have attributes and functionality associated with them
 
+### Jeremiah's Database Normalization Rules
+0. Each table should describe only 1 object
+0. Each row represents 1 instance of the object
+0. Only one data per data box AND no similar columns e.g. Phone no 1 || phone no 2 || phone no 3. Lists within an object should be broken off into associated tables
+0. No repetition of row data - common data should be broken off into associated objects
+0. Don’t store stuff you can work out easily from other object data
+0. YOU CAN BREAK THE RULES as long as it is done consciously and with good reason (e.g. don’t make tables for the sake of making them. Don’t spend too much time creating databases and lose focus on the product, especially when it is in infancy stage and you don’t actually need that complex databases)
+
 # 2. [Database Design Challenge - Model your favourite app!](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-16-databaseDesign-challenge)
 
 # 3. SQL Setup, Insert, Update and Delete
