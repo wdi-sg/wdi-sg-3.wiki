@@ -5,7 +5,8 @@
 0. SQL Lab
 
 #Homework:
-1.
+1. Map out database for your mini projects
+2. 4. [SQL Lab Game](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-16-SQL-lab)
 
 ***
 
@@ -46,18 +47,3 @@
 - Describe the relationship between tables, rows, and columns
 - Draw an ERD diagram
 - Explain the difference between table relationships
-
-### Common Postgresql Commands
-
-Here are a list of some common Postgresql commands that you might need:
-
-- `\c` - connect to database
-- `\l`
-- `\d`
-- `\d+`
-- `\q`
-- `\h` - help
-
-# 4. [SQL Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-16-SQL-lab)
-
-Links to wdi-sg-3: (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-5-git-lab)
