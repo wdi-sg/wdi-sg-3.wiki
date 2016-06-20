@@ -17,5 +17,10 @@
     - [Day 13] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-13)
     - [Day 14] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-14)
     - [Day 15] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-15)
+    - [Day 16] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-16)
+    - [Day 17] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-17)
+    - [Day 18] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-18)
+    - [Day 19] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-19)
+    - [Day 20] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-20)
 
 Note: Links wont work till the day itself
