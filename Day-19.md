@@ -9,6 +9,9 @@
 ***
 
 # 1. Modeling Relationships
+
+### [Jeremiah's Pizza Shop Example](https://github.com/jeremiahalex/wdi-sg-3/tree/master/Day-19-pizza-shop-example)
+
 ### Objectives
 *After this lesson, students will be able to:*
 
