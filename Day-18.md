@@ -8,4 +8,6 @@
 
 ***
 
-# 1. [Models & Migration Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-18-modelsMigration-lab)
+# 1. Recap of Rails MVC
+####[Jeremiah's Pizza Shop Example part 1](https://github.com/jeremiahalex/wdi-sg-3/tree/master/Day-18-pizza-shop-example)
+# 2. [Models & Migration Lab](https://github.com/jeremiahalex/wdi-sg-3/tree/master/Day-18-modelsMigration-lab)
