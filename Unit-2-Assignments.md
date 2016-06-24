@@ -1,4 +1,4 @@
-# Unit 1 Assignments & Projects:
+# Unit 2 Assignments & Projects:
 0. Wiki with at least one model, views & controller (Mini Project 3)
 0. [Project 2(a)](https://github.com/jeremiahalex/wdi-sg-3/tree/master/Project-2a): Micro blog/instagram/twitter mash. Compulsory.
 0. [Project 2(b)](https://github.com/jeremiahalex/wdi-sg-3/tree/master/Project-2b): Optional but encouraged! [
