@@ -11,7 +11,7 @@
     - [Day 7] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-7)
     - [Day 8] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-8)
     - [Day 9] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-9)
-- [Unit 2 Assignments] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Unit-1-Assignments)
+- [Unit 2 Assignments] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Unit-2-Assignments)
     - [Day 11] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-11)
     - [Day 12] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-12)
     - [Day 13] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-13)
