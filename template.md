@@ -14,4 +14,4 @@
 
 # 3.
 
-Links to wdi-sg-3: (https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-5-git-lab)
+(https://github.com/jeremiahalex/wdi-sg-3/tree/master/day-32-ajax-lab)
