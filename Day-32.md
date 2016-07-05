@@ -5,7 +5,7 @@
 0. Mini Project 3a: API Client
 
 #Homework:
-0. Mini Project - Build something that consumes public API. Suggested public api sites:
+0. Mini Project - Build something that consumes public API. Host it on Github pages branch. Suggested public api sites:
     - https://data.gov.sg/
     - https://www.publicapis.com/
 1. [Underscore.js](http://underscorejs.org/)
