@@ -5,12 +5,17 @@
 0. Mini Project 3a: API Client
 
 #Homework:
-0. Mini Project 3a - Build something that consumes public API.
+0. Mini Project 3a - API CLient.
 
-   Host it on Github pages branch. Suggested public api sites:
+ Using HTML, CSS, Javascript and Ajax build a Single Page Application that allows a user to interact with your favourite public API
+
+ As a minimum it should consume two API end points.
+
+  For examples it could get a list of movies based on the user's search input and display them in a list. When a user clicks on an item in the list it could then fetch full details for that item and display them. Like our Index/Show actions.
+  
+ Host it on Github pages branch. Suggested public api sites:
     - https://data.gov.sg/
     - https://www.publicapis.com/
-
 
 1. [Underscore.js](http://underscorejs.org/)
 2. [.validate](https://jqueryvalidation.org/validate/) - Jquery Validation Plugin, client side validation on your forms (check the form before they even send any data)
