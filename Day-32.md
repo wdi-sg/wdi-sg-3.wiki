@@ -5,9 +5,13 @@
 0. Mini Project 3a: API Client
 
 #Homework:
-0. Mini Project - Build something that consumes public API. Host it on Github pages branch. Suggested public api sites:
+0. Mini Project 3a - Build something that consumes public API.
+
+   Host it on Github pages branch. Suggested public api sites:
     - https://data.gov.sg/
     - https://www.publicapis.com/
+
+
 1. [Underscore.js](http://underscorejs.org/)
 2. [.validate](https://jqueryvalidation.org/validate/) - Jquery Validation Plugin, client side validation on your forms (check the form before they even send any data)
 3. Read up on automating your workflow (asset pipeline, gulp, grunt)
