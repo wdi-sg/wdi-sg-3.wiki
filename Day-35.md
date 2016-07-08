@@ -5,7 +5,9 @@
 0. Mini project 3b: API.you
 
 #Homework:
-1. Mini Project 3b: API dot YOU    
+0. Finish Mocha & Chai lab (see below)
+0. Finish Mini Project 3a - build an app that comsumes API
+0. Mini Project 3b: API dot YOU    
 Now that you know how to build APIs your next challenge is to build one that returns information about you.
 
 SPOILER ALERT: In the next unit you're going to build a Single Page Personal Website using your API and a frontend framework.
