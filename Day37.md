@@ -12,6 +12,8 @@
 ### Objectives
 - Explain the difference between embedded and referenced documents, and how we use each to model relationships in MongoDB
 - Issue basic CRUD commands to a database from the Mongo Shell
+- Reference other documents in an instance of a model
+- Work with embedded and referenced documents with Mongoose
 
 ### Preparation
 - Create an Express app from scratch
