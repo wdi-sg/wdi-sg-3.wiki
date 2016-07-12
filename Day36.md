@@ -119,3 +119,4 @@ Show the collections of the current database `> show collections`.
 
 
 # 3. Lab: Add Models to an API
+- set up a new mLab, create databases for your candies (no more arrays!)
