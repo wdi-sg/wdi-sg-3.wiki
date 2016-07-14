@@ -27,17 +27,12 @@
   3. https://www.atlassian.com/git/tutorials/merging-vs-rebasing ('Conceptual Overview' section)
   4. http://nvie.com/posts/a-successful-git-branching-model/
 
+### Good resources
+[Gitup](http://gitup.co/)
+
 # 2. Guest Speaker: Nikunj (Stripe, Payment Integrations)
 
 # 3. Team Express API Lab
-
-# 4. Node Deployment
-### Objectives
-*After this lesson, students will be able to:*
-
-- Deploy a Node.js app
-- Push and pull from MongoDB using a live web interface
-- Compare deployment with Rails and a relational database to Node with a noSQL database
 
 ### Preparation
 *Before this lesson, students should already be able to:*

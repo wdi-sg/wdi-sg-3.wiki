@@ -8,7 +8,7 @@
 
 ***
 
-# 1. Continuous Integration
+# 1. Continuous Integration & Deployment
 
 ### Local Git -> _git push_ -> Github -> Code Ship -> _run test, test pass_ -> Deploy to Heroku
 
