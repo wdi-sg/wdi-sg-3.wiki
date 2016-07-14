@@ -19,3 +19,7 @@ Is it 5.45pm? please head to gasd.herokuapp.com to update your Dashboard! (gasd 
 - suggest how we can improve our instruction.
 
 Built painstakingly by Jonathan, please update it daily!
+
+## Licensing
+0. All content is licensed under a CC­BY­NC­SA 4.0 license.    
+0. All software code is licensed under GNU GPLv3. For commercial use or alternative licensing, please contact legal@ga.co.
