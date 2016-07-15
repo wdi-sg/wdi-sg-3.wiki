@@ -1,7 +1,7 @@
 # Unit 2 Assignments & Projects:
 0. Mini Project 3a: Build an app that consumes an API
 0. Mini Project 3b: API.you - details below
-0. [Project 3](https://github.com/jeremiahalex/wdi-sg-3/tree/master/Project-3)
+0. [Project 3](https://github.com/jeremiahalex/wdi-sg-3/blob/master/Project-3.md)
 
 ### The following assignments all need to be:
 - Individually hosted on gh-pages
