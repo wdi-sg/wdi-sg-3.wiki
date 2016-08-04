@@ -33,6 +33,7 @@
     - [Day 37] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-37)
     - [Day 38] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-38)
     - [Day 39] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-39)
-    - [Day 40] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-40)    
-
+    - [Day 40] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-40)
+    - [Day 46] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Day-46)    
+- [Unit 4 Assignments] (https://github.com/jeremiahalex/wdi-sg-3/wiki/Unit-4-Assignments)
 Note: Links wont work till the day itself
